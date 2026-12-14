@@ -2,7 +2,7 @@
 
 Count object centres inside another label.
 
-[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation)
+[Run in Fiji](#run-in-fiji) | [Read and save results](#read-and-save-results) | [Worked example](#worked-example) | [Automation](#automation) | [Numerical results and CSV](Analysis.md)
 
 ## Install
 
@@ -30,7 +30,20 @@ Open CPC/Objects/CPC_Summary.csv for pairwise totals. Use the corresponding per-
 
 In the supplied example, 3 of 4 A centres fall in B (75%). Only 1 of 4 B centres falls in A (25%). Check the hit rows in each direction.
 
+### Example output
+
+Each centroid remains inside its shifted partner. Expect 100% in both directions despite a 75% volume overlap. This two-pixel shift differs from the separate Fiji tutorial dataset.
+
+| Image | vs | Objects | Colocalized | % Colocalized |
+| --- | --- | --- | --- | --- |
+| Source | Target | 4 | 4 | 100 |
+| Target | Source | 4 | 4 | 100 |
+
+[Reproduce this table with the practice script](Analysis.md#worked-example).
+
 ## Automation
+
+[Run a self-contained Groovy example and export measurements](Analysis.md).
 
 Open **Plugins > New > Macro** in Fiji. Replace Label A and Label B with open window titles. For the supplied images, run the [practice macro](../demo/run_demo.ijm) from its original folder. Paste the command and choose **Run**.
 
