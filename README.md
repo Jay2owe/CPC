@@ -1,5 +1,7 @@
 # CPC — Centre-Particle Coincidence
 
+[**Fiji guide**](docs/FIJI.md) - Count object centres inside another label. [Read results](docs/FIJI.md#read-and-save-results) | [Automation](docs/FIJI.md#automation)
+
 [![Build](https://github.com/Jay2owe/CPC/actions/workflows/build-main.yml/badge.svg)](https://github.com/Jay2owe/CPC/actions/workflows/build-main.yml)
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](LICENSE)
 [![JitPack](https://jitpack.io/v/Jay2owe/CPC.svg)](https://jitpack.io/#Jay2owe/CPC)
